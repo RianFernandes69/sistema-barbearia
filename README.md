@@ -42,3 +42,7 @@ python barbearia_v1.py
 Este projeto é de autoria de Rian Fernandes. É proibida a cópia, distribuição, modificação, comercialização ou utilização deste código, no todo ou em parte, sem autorização prévia e expressa do autor.
 
 A publicação deste projeto no GitHub tem finalidade de apresentação de portfólio e demonstração de conhecimentos em programação. Isso não concede permissão para uso, reprodução ou exploração comercial do código.
+
+## Autor
+
+**Rian Fernandes — RF.dev** · [Perfil e projetos no GitHub](https://github.com/RianFernandes69/RianFernandes69) · [Portfólio](https://rianfernandes-dev.vercel.app/)
